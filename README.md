@@ -122,3 +122,5 @@ On MacOS:
 
 Jira Metrics will then read the configuration file and do its magic.
 
+# About the Author
+I'm Filipe Albero Pomar. Engineering manager, sometime product manager, still hands-on with the code. Curious how? More at [alpomar.dev](https://alpomar.dev)
