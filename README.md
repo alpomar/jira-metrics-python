@@ -123,4 +123,4 @@ On MacOS:
 Jira Metrics will then read the configuration file and do its magic.
 
 # About
-I'm Filipe Albero Pomar, an engineering manager in London. Still writing code by night, some badly, mostly on purpose. More about me (and my AI Twin) at alpomar.dev
+I'm Filipe Albero Pomar, an engineering manager in London. Still writing code by night, some badly, mostly on purpose. More about me (and my AI Twin) at [alpomar.dev](https://alpomar.dev)
